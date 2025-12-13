@@ -1,0 +1,4 @@
+health_guardian/venv/
+__pycache__/
+*.pyc
+.env
